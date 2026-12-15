@@ -30,7 +30,7 @@ https://lapse.hackclub.com/timelapse/Eh5YmG-feINK
 
 ---
 
-### December 15th: Research
+### December 15th: CAD for Cycloidal Drive
 
 After some more researching on cycloidal drives and reduction gearing, I found another option, Lotus Drives: the reason I still decided not to use these was that they were relatively unpopular within robotic arms, and there was little information online regarding them. 
 
