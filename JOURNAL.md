@@ -38,7 +38,7 @@ After finalising my option, I started CADing my cycloidal drives, on a NEMA17 st
 
 I added improved pin radiuses and capability to attach bearings to the pins. I then compiled the bearings needed and added them to a 'to add' section of my BOM. I then finally made a cycloidal drive sub-assembly in Onshape where I assembled the drive using fastened and revolute mates.
 
-<img width="854" height="837" alt="image" src="https://github.com/user-attachments/assets/d1c50aa2-4951-4965-8197-6429c1e20b2c" />
+<img width="347" height="337" alt="image" src="https://github.com/user-attachments/assets/d1c50aa2-4951-4965-8197-6429c1e20b2c" />
 
 **Total time spent: 3.2h**
 
