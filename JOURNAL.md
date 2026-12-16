@@ -7,7 +7,10 @@ created_at: "2026-12-12"
 
 ---
 
-### December 12th - 13th: Initial Research
+## Stage 1: Research
+
+
+### December 12th - 13th: Research
 
 I researched 3D printers, decided on what I would make, a robotic arm printer. I then made a mind-map of 2 online open-source projects that were similar to what I wanted to make.
 
@@ -30,6 +33,9 @@ https://lapse.hackclub.com/timelapse/Eh5YmG-feINK
 
 ---
 
+## Stage 2: CAD
+
+
 ### December 15th: CAD for Cycloidal Drive
 
 After some more researching on cycloidal drives and reduction gearing, I found another option, Lotus Drives: the reason I still decided not to use these was that they were relatively unpopular within robotic arms, and there was little information online regarding them. 
@@ -45,3 +51,26 @@ I added improved pin radiuses and capability to attach bearings to the pins. I t
 https://lapse.hackclub.com/timelapse/cwdtCJNqUxgR
 
 ---
+
+### December 16th: CAD for Base
+
+After the cycloidal drive sub-assembly was complete, I started CADing the base.
+
+I decided to use a thin cylindrical base, with a wide bottom to keep the robot as stable as possible, in build, I plan to screw it down to a larger base in case it starts to tip over, so I added 5 M3 screw holes in a circular pattern
+
+I added a bearing between the rotating bit and the base that sits still, to prevent too much friction between them. the bearing is currently press-fit, but I may change that.
+
+<img width="241" height="331" src="https://github.com/user-attachments/assets/b30abee4-6617-43dc-b19d-9de42d15c4fc" />
+
+<img width="342" height="318" src="https://github.com/user-attachments/assets/56f2956c-e408-4d66-96fe-ab10d807fce0" />
+
+<img width="423" height="291" src="https://github.com/user-attachments/assets/91c66230-425c-44f0-9727-fd88d0d64700" />
+
+
+**Total time spent: 2.5h**
+
+[https://lapse.hackclub.com/timelapse/cwdtCJNqUxgR
+](https://lapse.hackclub.com/timelapse/bNsfVlreCKdu)
+
+---
+
