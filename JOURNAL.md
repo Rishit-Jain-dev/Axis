@@ -87,7 +87,7 @@ I created the wrist to be easily hot swappable with magnets and screwholes, and 
 <img width="343" height="341" alt="Screenshot 2026-12-18 214828" src="https://github.com/user-attachments/assets/32eb3d94-2121-4a4b-8b68-fd6b5af373e7" />
 <img width="583" height="334" alt="Screenshot 2026-12-18 214737" src="https://github.com/user-attachments/assets/40cec7dd-4c08-4544-95eb-c33b7b16d29f" />
 
-**Total time spent: 2.5h**
+**Total time spent: 3.5h**
 
 https://lapse.hackclub.com/timelapse/vFpIndZzw98m
 
