@@ -74,3 +74,22 @@ I added a bearing between the rotating bit and the base that sits still, to prev
 
 ---
 
+### December 17th-18th: CAD for remaining joints
+
+Now that the base was complete, I created the remaining arms, connected together with NEMA17 stepper motors.
+
+This is where torque calculations were the most important, I used the same 20:1 cycloidal drive that I designed previously for the shoulder, and elbow joints, and connected the wrist via direct drive directly to the stepper's shaft, as it doesnt require too much torque.
+
+I created the wrist to be easily hot swappable with magnets and screwholes, and a rotating joint. My total number of motors added up to 6! (7 if you include the bowden extruder)
+
+<img width="483" height="340" alt="Screenshot 2026-12-18 214852" src="https://github.com/user-attachments/assets/11e0fd69-493f-4933-9f7f-9bd31311170c" />
+<img width="490" height="368" alt="Screenshot 2026-12-18 214840" src="https://github.com/user-attachments/assets/4d220475-8607-4668-bcee-a8a8ae63bc7d" />
+<img width="343" height="341" alt="Screenshot 2026-12-18 214828" src="https://github.com/user-attachments/assets/32eb3d94-2121-4a4b-8b68-fd6b5af373e7" />
+<img width="583" height="334" alt="Screenshot 2026-12-18 214737" src="https://github.com/user-attachments/assets/40cec7dd-4c08-4544-95eb-c33b7b16d29f" />
+
+**Total time spent: 2.5h**
+
+https://lapse.hackclub.com/timelapse/vFpIndZzw98m
+
+---
+
