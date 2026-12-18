@@ -89,7 +89,27 @@ I created the wrist to be easily hot swappable with magnets and screwholes, and 
 
 **Total time spent: 3.5h**
 
+
 https://lapse.hackclub.com/timelapse/vFpIndZzw98m
 
 ---
 
+## Stage 3: BOM + Final design checks
+
+---
+
+### December 17th-18th: Bill of Materials
+
+CAD is done, I'm almost ready to submit the project for funding!
+
+I created the BOM in google sheets, and found part listings for each part needed. I found it hard to find reliable listings that were still cheap enough to keep a decent budget. Ultimately, I ended up with a total of $375 for the entire build, including $20 for ABS filament.
+
+One of the problems was sourcing parts for the UK, as parts that cost 2 dollars in the US tend to cost about 2 pounds in the UK, which hurts alot with the current exhange rates.
+
+<img width="1167" height="566" alt="image" src="https://github.com/user-attachments/assets/85cfa544-e67c-4dab-b3c4-91da915064d4" />
+
+**Total time spent: 3.5h**
+
+https://lapse.hackclub.com/timelapse/aDswcqpUhEW4
+
+---
