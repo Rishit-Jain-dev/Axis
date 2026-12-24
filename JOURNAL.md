@@ -94,7 +94,7 @@ https://lapse.hackclub.com/timelapse/vFpIndZzw98m
 
 ---
 
-## Stage 3: BOM + Final design checks
+## Stage 3: BOM + Final design
 
 ---
 
@@ -113,3 +113,21 @@ One of the problems was sourcing parts for the UK, as parts that cost 2 dollars 
 https://lapse.hackclub.com/timelapse/aDswcqpUhEW4
 
 ---
+
+### December 23th-24th: 3D printing + render
+
+I went back to my CAD to add the hotend assembly to the wrist. 
+
+I decided to use the Ender 3 V2 hotend assembly. I chose to use a premade hotend assembly as I didn't want to trouble myself with extremely high temperatures (>300) and decently high voltage heaters (24v).
+
+<img width="842" height="672" alt="Screenshot 2026-12-24 095643" src="https://github.com/user-attachments/assets/faa268de-a740-4d9d-a8b3-1c7e804e6a50" />
+
+Then I added a plywood base to the CAD, to demonstrate more accurately what it would look like in real life. I also added the controller board and the Bowden extruder to the CAD. A bowden extruder just means that the filament is pushed into the hotend further away from the hotend, rather than right next to it, which would be direct drive. I chose a bowden extruder as it was faster and lighter, which is really needed for my extremely weak wrist assembly.
+
+I'm using a 24V PSU as that is what the hotend uses, and also because its easier to use for stuff like NEMA17 motors and this specific control board.
+
+<img width="1242" height="822" alt="Screenshot 2026-12-18 235852" src="https://github.com/user-attachments/assets/2f47c3dd-d395-4182-8c7e-773f2b11894b" />
+
+**Total time spent: 1.5h**
+
+https://lapse.hackclub.com/timelapse/3QkrUelbe-OT
