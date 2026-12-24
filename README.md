@@ -4,6 +4,8 @@
 
 <b><i>A robotic arm 3D printer made for Infill, Hack Club.</i></b>
 
+<b><i>https://cad.onshape.com/documents/7f182b1e3c7eedfabe0e1735/w/fe11f8cc5a30b3958e41ae4a/e/8db63a33b370724b47cfa37c?renderMode=0&uiState=6b2cf6baba0694f33ef35be6</i></b>
+
 <br><br>
 
 <img width="1242" height="822" alt="Screenshot 2026-12-18 235852" src="https://github.com/user-attachments/assets/02ea1256-b346-427a-b002-d89174068eb7" />
