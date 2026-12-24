@@ -128,6 +128,14 @@ I'm using a 24V PSU as that is what the hotend uses, and also because its easier
 
 <img width="1242" height="822" alt="Screenshot 2026-12-18 235852" src="https://github.com/user-attachments/assets/2f47c3dd-d395-4182-8c7e-773f2b11894b" />
 
+
+> <img width="1672" height="941" alt="Robotic Arm 3D Printing Benchy" src="https://github.com/user-attachments/assets/37ed4ae3-f7f3-427b-b5cc-a25963e00d3c" />
+> 
+>
+> (AI GENERATED) render of it printing a benchy
+>
+
+
 **Total time spent: 1.5h**
 
 https://lapse.hackclub.com/timelapse/3QkrUelbe-OT
